@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LinkPilot</string>
+    <string name="accessibility_desc">Automates LinkedIn Catch Up messages daily and Grow connections on Sunday evening.</string>
+</resources>
